@@ -12,8 +12,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #EXTINF:-1 group-title="EVENT 028/NOVEMBER/2026" tvg-logo="https://iili.io/FtSr5Mb.jpg", 04:00 WIB Nottingham Forest vs Chelsea
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-http://ikitv.sqn.at:8000/play/a023/index.m3u8
-
+http://202.150.172.59/VTVHD/index.m3u8
 #EXTINF:-1 group-title="EVENT 027/NOVEMBER/2026" tvg-logo="https://iili.io/3cSp4Lu.md.png", 16:40 WIB MotoGP Practice: Motul Grand Prix of Valencia - MotoGP 2026 Round 22
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
