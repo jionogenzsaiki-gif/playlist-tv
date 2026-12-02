@@ -2634,10 +2634,7 @@ https://live1.quickscoreboardz.com/live/channel62.m3u8?wsSecret=d61cb551b32cf149
 #EXTINF:-1 group-title="CADANGAN EVENT" tvg-logo="https://iili.io/KfT7PJ2.jpg", TES
 
 <================================================>
-
-#EXTINF:-1 group-title="FILM NEW" tvg-logo="https://en.wikipedia.org/wiki/File:Logo_VTV1_HD.png", FILM NEW
-https://nvelop-livecloud.pstatic.net/chzzk/lip2_kr/cflexnmss2u0007/8knltwg5otcw4ydygprsrgrq92vv4rypwnwi/q9fmdqfiw4eneyy6c5hk8tc2vv4rypwj2o_hls_playlist.m3u8?hdnts=st=1795773906~exp=1795835116~acl=*/8knltwg5otcw4ydygprsrgrq92vv4rypwnwi/*~hmac=84d9842a0abae01eed2bf6849da08c931c654dcb151b11dc5e263aa26b23fb43
-#EXTINF:-1 group-title="FILM NEW" tvg-logo="https://en.wikipedia.org/wiki/File:Logo_VTV1_HD.png", 17:00 WIB Heungkuk Pink Spiders (W) vs GS Caltex Seoul KIXX (W)
+#EXTINF:-1 group-title="FILM NEW" tvg-logo="https://en.wikipedia.org/wiki/File:Logo_VTV1_HD.png",VTV HD
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 
 
